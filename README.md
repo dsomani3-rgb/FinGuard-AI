@@ -130,6 +130,31 @@ Users can explore different financial scenarios and understand their potential c
 - Rapid prototyping
 - Collaborative software engineering
 
+## ⚡ Performance Optimization
+
+Optimized the frontend production build using Vite and Rollup vendor code splitting to improve bundle modularity and caching potential.
+
+| Performance Metric | Before | After |
+|---|---:|---:|
+| Largest JavaScript chunk | 920.49 kB | 411.28 kB |
+| Main application bundle | 920.49 kB | 52.19 kB |
+| Total JavaScript size | 920.49 kB | 918.03 kB |
+| Gzipped JavaScript size | 265.67 kB | 264.35 kB |
+| Local build time | 1.23s | 1.16s |
+| Chunk-size warnings | Present | Resolved |
+
+### Key Achievements
+
+- Reduced the largest JavaScript chunk by **55.32%**.
+- Separated React, Recharts, Auth0, and Markdown dependencies.
+- Eliminated production chunk-size warnings.
+- Improved bundle modularity and caching potential.
+- Successfully verified the production build.
+- Verified local Auth0 sign-in.
+- Removed environment files from Git tracking.
+
+> Performance measurements are based on local Vite production builds. Runtime loading performance has not been independently benchmarked.
+
 ## 👩‍💻 My Contributions
 
 **Dhanashree Nilesh Somani**
@@ -162,21 +187,41 @@ This project strengthened my practical experience in full-stack engineering, gen
 | [🚀 Local Setup](docs/SETUP.md) | Installation and local development instructions |
 | [🔌 API Documentation](docs/API.md) | REST API endpoints and example requests |
 | [☁️ Deployment Guide](docs/DEPLOYMENT.md) | Cloud deployment architecture and configuration |
+
 ## 🚧 Development Roadmap
 
+### ✅ Completed Milestones
+
 - [x] Financial preparedness assessment
-- [x] AI financial assistant
+- [x] AI financial assistant interface
 - [x] Financial decision simulator
 - [x] Emergency preparedness analysis
 - [x] Interactive financial dashboard
-- [x] Authentication integration
+- [x] Auth0 authentication integration
+- [x] Technical documentation
+- [x] Application screenshots
+- [x] GitHub project management board
+- [x] Python 3.12 compatibility setup
+- [x] Frontend vendor code splitting
+- [x] Production build verification
+- [x] Environment files removed from Git tracking
+
+### 🔮 Future Enhancements
+
+- [ ] Secure cloud deployment using Vercel and Render
+- [ ] Rotation of previously exposed credentials
+- [ ] Improved AI conversational memory
 - [ ] Deterministic insurance scoring
-- [ ] Authoritative flood-risk data integration
-- [ ] Persistent user profiles
+- [ ] Authoritative FEMA flood-risk data integration
+- [ ] Persistent user profiles and financial history
 - [ ] Comprehensive automated testing
-- [ ] Continuous integration and deployment
+- [ ] GitHub Actions CI/CD pipeline
+- [ ] Docker containerization
 - [ ] Enhanced financial data privacy
+- [ ] API rate limiting
 - [ ] Expanded emergency simulation scenarios
+- [ ] Mobile responsiveness improvements
+- [ ] Runtime performance benchmarking
 
 ## ⚠️ Disclaimer
 
