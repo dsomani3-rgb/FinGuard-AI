@@ -48,6 +48,30 @@ FinGuard AI addresses these challenges through an interactive and personalized f
 | 🔐 Authentication | Auth0 authentication integration |
 | 📈 Interactive Dashboard | Financial visualizations powered by Recharts |
 
+## 📸 Application Showcase
+
+Explore FinGuard AI's interactive financial wellness platform, designed to transform complex financial data into actionable insights.
+
+### 📊 Financial Health Dashboard
+
+A comprehensive overview of financial health, risk exposure, emergency savings, and personalized financial insights.
+
+![Financial Dashboard](docs/screenshots/dashboard.png)
+
+### 🎯 Personalized Financial Action Plan
+
+A structured 90-day roadmap designed to help users improve their financial resilience and achieve financial wellness.
+
+![Financial Action Plan](docs/screenshots/action-plan.png)
+
+### 🤖 AI-Powered Financial Coach
+
+An interactive conversational interface designed to provide personalized financial guidance and actionable recommendations.
+
+![AI Financial Coach](docs/screenshots/ai-coach.png)
+
+---
+
 ## 🏗️ System Architecture
 
 ```mermaid
