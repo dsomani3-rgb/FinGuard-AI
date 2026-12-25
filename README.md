@@ -154,7 +154,14 @@ This project strengthened my practical experience in full-stack engineering, gen
 - Implemented interactive financial decision simulations.
 - Integrated authentication and personalized recommendations.
 - Presented financial insights through interactive dashboards.
+  
+## 📚 Technical Documentation
 
+| Documentation | Description |
+|---|---|
+| [🚀 Local Setup](docs/SETUP.md) | Installation and local development instructions |
+| [🔌 API Documentation](docs/API.md) | REST API endpoints and example requests |
+| [☁️ Deployment Guide](docs/DEPLOYMENT.md) | Cloud deployment architecture and configuration |
 ## 🚧 Development Roadmap
 
 - [x] Financial preparedness assessment
