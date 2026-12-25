@@ -1,220 +1,190 @@
-# 🛡️ FinGuard AI — Emergency Financial Preparedness Coach
+# 🛡️ FinGuard AI
 
-> Built for the StateFarm Financial Wellness Hackathon Track  
-> Stack: **React + Vite** (frontend) · **FastAPI + Python** (backend)
+> Smarter decisions. Stronger finances. A more resilient future.
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 📁 Project Structure
+## 🚀 Project Overview
 
-```
-finguard/
-├── backend/
-│   ├── main.py            # FastAPI app — all routes & logic
-│   └── requirements.txt   # Python dependencies
-└── frontend/
-    ├── src/
-    │   ├── pages/         # Landing, Onboarding, Dashboard, Chat
-    │   ├── components/    # Navbar, ScoreRing
-    │   └── utils/api.js   # API calls to backend
-    ├── index.html
-    ├── vite.config.js
-    └── package.json
-```
+What if you could understand the financial impact of an unexpected emergency before it actually happened?
 
----
+FinGuard AI is an AI-powered financial wellness and emergency preparedness platform designed to help individuals evaluate financial risks, simulate spending decisions, and develop personalized strategies for financial resilience.
 
-## 🚀 Local Setup
+By combining generative AI, financial scoring algorithms, scenario simulations, and interactive visualizations, FinGuard AI transforms financial information into actionable insights.
 
-### Prerequisites
-- **Python 3.9+** — [python.org](https://python.org)
-- **Node.js 18+** — [nodejs.org](https://nodejs.org)
-- **npm** (comes with Node)
+🏆 Developed collaboratively during the State Farm Financial Wellness Hackathon.
 
----
+## 🎯 Problem Statement
 
-### Step 1 — Backend (FastAPI)
+Financial uncertainty affects individuals across different income levels. Common challenges include:
 
-```bash
-# Navigate to backend folder
-cd finguard/backend
+- Limited emergency savings
+- Unexpected financial emergencies
+- Difficulty understanding financial risks
+- Lack of personalized financial guidance
+- Uncertainty about major financial decisions
+- Inadequate insurance preparedness
 
-# Create a virtual environment
-python -m venv venv
+FinGuard AI addresses these challenges through an interactive and personalized financial wellness experience.
 
-# Activate it
-# On Mac/Linux:
-source venv/bin/activate
-# On Windows:
-venv\Scripts\activate
+## ✨ Key Features
 
-# Install dependencies
-pip install -r requirements.txt
+| Feature | Description |
+|---|---|
+| 🤖 AI Financial Assistant | Personalized guidance powered by Google Gemini |
+| 📊 Financial Preparedness | Weighted financial assessment and resilience scoring |
+| 💰 Emergency Fund Analysis | Personalized emergency savings gap calculation |
+| 🔮 Decision Simulator | Safe, balanced, and risky financial scenarios |
+| 🚨 Emergency Simulation | Financial impact assessment for unexpected job loss |
+| 🏠 Risk Assessment | Preliminary location-based risk estimation |
+| 🛡️ Insurance Guidance | Profile-based insurance recommendations |
+| 📋 Action Plans | Personalized multi-week financial improvement plans |
+| 🔐 Authentication | Auth0 authentication integration |
+| 📈 Interactive Dashboard | Financial visualizations powered by Recharts |
 
-# Start the server
-uvicorn main:app --reload --port 8000
-```
+## 🏗️ System Architecture
 
-✅ Backend runs at: **http://localhost:8000**  
-📖 API docs at: **http://localhost:8000/docs** (Swagger UI)
-
----
-
-### Step 2 — Frontend (React + Vite)
-
-Open a **new terminal tab**, then:
-
-```bash
-# Navigate to frontend folder
-cd finguard/frontend
-
-# Install dependencies
-npm install
-
-# Start dev server
-npm run dev
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[Auth0 Authentication]
+    B --> D[FastAPI Backend]
+    D --> E[Financial Scoring Engine]
+    D --> F[Scenario Simulation Engine]
+    D --> G[Google Gemini API]
+    D --> H[Risk Assessment]
+    E --> I[Personalized Insights]
+    F --> I
+    G --> I
+    H --> I
+    I --> J[Interactive Dashboard]
 ```
 
-✅ Frontend runs at: **http://localhost:5173**
+The architecture combines a React-based frontend with a Python backend, integrating financial assessment algorithms and generative AI services through REST APIs.
 
-> The Vite dev server proxies `/api/*` requests to `http://localhost:8000` automatically.
+## 🔄 Application Workflow
 
----
-
-## 🧪 Test the App
-
-1. Go to **http://localhost:5173**
-2. Click **"Get My Free Assessment"**
-3. Complete the 3-step quiz
-4. See your personalized risk dashboard
-5. Click **"AI Coach"** to ask financial questions
-
----
-
-## 🔌 API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/` | Health check |
-| POST | `/api/analyze` | Analyze user profile → scores + plan |
-| POST | `/api/chat` | AI chat response |
-| GET | `/api/flood-risk/{zip}` | Flood risk by ZIP |
-| GET | `/api/insurance-products` | List all insurance products |
-
-### Example: Analyze Profile
-```bash
-curl -X POST http://localhost:8000/api/analyze \
-  -H "Content-Type: application/json" \
-  -d '{
-    "age": 28,
-    "annual_income": 72000,
-    "monthly_expenses": 3200,
-    "dependents": 1,
-    "housing_type": "rent",
-    "zip_code": "77001",
-    "employment": "employed",
-    "has_savings": false,
-    "savings_months": 0
-  }'
+```mermaid
+flowchart LR
+    A[Financial Profile] --> B[Financial Assessment]
+    B --> C[Risk Evaluation]
+    C --> D[Scenario Simulation]
+    D --> E[AI Recommendations]
+    E --> F[Action Plan]
 ```
 
+## 🤖 AI Integration
+
+FinGuard AI combines generative AI with rule-based financial assessment.
+
+- Google Gemini API integration
+- Context-aware financial responses
+- Personalized recommendations
+- Financial profile-based guidance
+- Rule-based fallback mechanism
+- AI-assisted financial planning
+
+## 📊 Financial Decision Modeling
+
+The application evaluates financial decisions through multiple dimensions:
+
+- Financial preparedness
+- Financial resilience
+- Financial stress
+- Risk exposure
+- Goal alignment
+- Emergency savings adequacy
+
+Users can explore different financial scenarios and understand their potential consequences before making decisions.
+
+## 🛠️ Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React, JavaScript, Vite |
+| Backend | Python, FastAPI |
+| Generative AI | Google Gemini API |
+| Authentication | Auth0 |
+| Data Validation | Pydantic |
+| Data Visualization | Recharts |
+| Communication | REST APIs |
+| Deployment Configuration | Vercel |
+| Version Control | Git and GitHub |
+
+## ⚙️ Engineering Highlights
+
+- Full-stack application development
+- RESTful API design and integration
+- Large language model integration
+- Rule-based financial assessment
+- Scenario-based decision modeling
+- Authentication integration
+- Interactive data visualization
+- Modular application architecture
+- Rapid prototyping
+- Collaborative software engineering
+
+## 👩‍💻 My Contributions
+
+**Dhanashree Nilesh Somani**
+
+As a collaborative team member, I contributed across multiple stages of the project, supporting its design, development, integration, testing, and refinement.
+
+My involvement included cross-functional collaboration across:
+
+- Frontend and user experience
+- Backend development and API integration
+- AI-powered application features
+- Financial assessment workflows
+- Application testing and refinement
+- Technical discussions and collaborative problem-solving
+
+This project strengthened my practical experience in full-stack engineering, generative AI integration, and rapid application development within a hackathon environment.
+
+## 📈 Project Outcomes
+
+- Developed an integrated financial wellness prototype.
+- Combined generative AI with rule-based financial assessments.
+- Implemented interactive financial decision simulations.
+- Integrated authentication and personalized recommendations.
+- Presented financial insights through interactive dashboards.
+
+## 🚧 Development Roadmap
+
+- [x] Financial preparedness assessment
+- [x] AI financial assistant
+- [x] Financial decision simulator
+- [x] Emergency preparedness analysis
+- [x] Interactive financial dashboard
+- [x] Authentication integration
+- [ ] Deterministic insurance scoring
+- [ ] Authoritative flood-risk data integration
+- [ ] Persistent user profiles
+- [ ] Comprehensive automated testing
+- [ ] Continuous integration and deployment
+- [ ] Enhanced financial data privacy
+- [ ] Expanded emergency simulation scenarios
+
+## ⚠️ Disclaimer
+
+FinGuard AI is an educational hackathon prototype designed to support financial awareness and preparedness.
+
+Financial scores, insurance recommendations, and location-based risk estimates are illustrative. They are not independently validated and should not be treated as professional financial, investment, or insurance advice.
+
+## 🤝 Team and Project Attribution
+
+This project was developed collaboratively as part of the State Farm Financial Wellness Hackathon.
+
+This repository is a portfolio fork of the original collaborative project, preserving the team's work and contribution history.
+
+🔗 [Original Team Repository](https://github.com/maheshjakaraddi25/Hackathon-2026)
+
 ---
 
-## ☁️ Deployment (Cloud)
-
-### Option A: Render.com (free tier, easiest)
-
-**Backend:**
-1. Push code to GitHub
-2. New Web Service → connect repo → select `backend/` folder
-3. Build command: `pip install -r requirements.txt`
-4. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-
-**Frontend:**
-1. New Static Site → select `frontend/` folder
-2. Build command: `npm install && npm run build`
-3. Publish directory: `dist`
-4. Set env var: `VITE_API_URL=https://your-backend.onrender.com`
-
-### Option B: Railway.app
-
-```bash
-# Install Railway CLI
-npm install -g @railway/cli
-railway login
-railway up
-```
-
-### Option C: Vercel (frontend) + Railway (backend)
-
-Frontend → Vercel: `vercel --prod` from `frontend/`  
-Backend → Railway: connect GitHub repo, set start command
-
----
-
-## 🔑 Adding Real AI (Claude or OpenAI)
-
-When you're ready to replace mock responses with real AI:
-
-### Claude (Anthropic)
-```python
-# In backend/main.py, replace mock_ai_chat() with:
-import anthropic
-client = anthropic.Anthropic(api_key="YOUR_KEY")
-
-def real_ai_chat(message: str, profile) -> str:
-    system = "You are a financial wellness coach. Answer in plain English, no jargon."
-    msg = client.messages.create(
-        model="claude-opus-4-5",
-        max_tokens=500,
-        system=system,
-        messages=[{"role": "user", "content": message}]
-    )
-    return msg.content[0].text
-```
-
-### OpenAI
-```python
-from openai import OpenAI
-client = OpenAI(api_key="YOUR_KEY")
-
-def real_ai_chat(message: str, profile) -> str:
-    res = client.chat.completions.create(
-        model="gpt-4o-mini",
-        messages=[
-            {"role": "system", "content": "You are a financial wellness coach."},
-            {"role": "user", "content": message}
-        ]
-    )
-    return res.choices[0].message.content
-```
-
----
-
-## 🛠️ Troubleshooting
-
-**Backend won't start:**
-- Make sure Python virtual environment is activated
-- Check Python version: `python --version` (needs 3.9+)
-
-**Frontend can't reach backend:**
-- Ensure backend is running on port 8000
-- Check `vite.config.js` proxy settings
-
-**CORS errors:**
-- Backend already has CORS configured for localhost:5173 and localhost:3000
-- For production, update `allow_origins` in `main.py`
-
-**Port already in use:**
-```bash
-# Kill port 8000
-lsof -ti:8000 | xargs kill -9
-# Kill port 5173
-lsof -ti:5173 | xargs kill -9
-```
-
----
-
-## 📜 License
-
-MIT — Built for StateFarm Financial Wellness Hackathon
+**Building financial resilience through intelligent technology.**
